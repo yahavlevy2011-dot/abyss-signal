@@ -1,5 +1,5 @@
 TIDRA update bridge — 2026-12-14
 
-Run TIDRA-Update-1.2.48.exe on an existing TIDRA installation to switch its update feed to the MediaFire package URL. The feed is in catalog.txt and the updater verifies the package SHA-256 before installing it.
+This bridge points existing TIDRA installations to the current GitHub-hosted package feed. It fetches catalog.txt from raw.githubusercontent.com; each package is checked against the catalog SHA-256 before installation.
 
-This bridge contains the small updater only. Use TIDRA-Setup.exe for a new installation or a full reinstall.
+The current catalog package is TIDRA V1.2.99 (build 225), based on the current Hotfix4 package.
