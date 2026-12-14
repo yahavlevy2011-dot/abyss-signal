@@ -1,5 +1,5 @@
 TIDRA update bridge — 2026-12-14
 
-This bridge points existing TIDRA installations to the current GitHub-hosted package feed. It fetches catalog.txt from raw.githubusercontent.com; each package is checked against the catalog SHA-256 before installation.
+This updater points existing TIDRA installations to the GitHub package feed. It verifies the downloaded package SHA-256 and supports the current package's 170 MB expanded size.
 
-The current catalog package is TIDRA V1.2.99 (build 225), based on the current Hotfix4 package.
+Current catalog: TIDRA V1.2.99 (build 225).
